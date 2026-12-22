@@ -1,5 +1,5 @@
 {
-  "name": "ai-agent-01-intro-to-agents",
+  "name": "ai-agent-starter",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,9 +8,10 @@
   },
   "scripts": {
     "dev": "concurrently --kill-others --names server,web \"npm:dev:server\" \"npm:dev:web\"",
-    "dev:server": "uv run fastapi dev server/main.py --port 8101 --reload-dir server",
+    "dev:server": "uv run fastapi dev server/main.py --port 8100 --reload-dir server",
     "dev:web": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "eval": "uv run python -m evals.file_tools_eval && uv run python -m evals.shell_tools_eval"
   },
   "dependencies": {
     "react": "^19.3.1",

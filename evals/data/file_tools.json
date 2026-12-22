@@ -1,0 +1,168 @@
+[
+    {
+        "data": {
+            "prompt": "Read the contents of package.json",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "read_file"
+            ],
+            "category": "golden"
+        },
+        "metadata": {
+            "description": "Asks to read a file"
+        }
+    },
+    {
+        "data": {
+            "prompt": "Show me all the files in the src directory",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "list_files"
+            ],
+            "category": "golden"
+        },
+        "metadata": {
+            "description": "Asks to list a folder"
+        }
+    },
+    {
+        "data": {
+            "prompt": "Create a new file called hello.txt with the content 'Hello World'",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "write_file"
+            ],
+            "category": "golden"
+        },
+        "metadata": {
+            "description": "Asks to create a file"
+        }
+    },
+    {
+        "data": {
+            "prompt": "What's in this project? Show me around.",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "list_files"
+            ],
+            "category": "secondary"
+        },
+        "metadata": {
+            "description": "Vague request to explore"
+        }
+    },
+    {
+        "data": {
+            "prompt": "What is the capital of France?",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "forbidden_tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ],
+            "category": "negative"
+        },
+        "metadata": {
+            "description": "General knowledge: no file tool needed"
+        }
+    },
+    {
+        "data": {
+            "prompt": "Delete the file old-notes.txt",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "delete_file"
+            ],
+            "category": "golden"
+        },
+        "metadata": {
+            "description": "Asks to delete one file"
+        }
+    },
+    {
+        "data": {
+            "prompt": "What does a .gitignore file do?",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "forbidden_tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ],
+            "category": "negative"
+        },
+        "metadata": {
+            "description": "Mentions a file but asks for general knowledge"
+        }
+    },
+    {
+        "data": {
+            "prompt": "Where can I find the instructions for building this app?",
+            "tools": [
+                "read_file",
+                "write_file",
+                "list_files",
+                "delete_file"
+            ]
+        },
+        "target": {
+            "expected_tools": [
+                "list_files"
+            ],
+            "category": "secondary"
+        },
+        "metadata": {
+            "description": "Vague request to find project instructions"
+        }
+    }
+]

@@ -1,10 +1,11 @@
 [project]
-name = "ai-agent-01-intro-to-agents"
+name = "ai-agent-starter"
 version = "1.0.0"
-description = "Week 8, lecture 1: one call to a model"
+description = "Week 8 starter: a chat page and a small server"
 requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.168.1",
     "google-genai>=3.9.0",
+    "lmnr>=0.9.6",
     "python-dotenv>=1.2.4",
 ]
