@@ -231,6 +231,17 @@ main {
   animation-delay: 0.3s;
 }
 
+.typing .typing-label {
+  width: auto;
+  height: auto;
+  margin-right: 4px;
+  border-radius: 0;
+  background: none;
+  color: #777b84;
+  animation: none;
+  font-size: 12px;
+}
+
 @keyframes bounce {
   0%, 60%, 100% { transform: translateY(0); opacity: 0.55; }
   30% { transform: translateY(-4px); opacity: 1; }

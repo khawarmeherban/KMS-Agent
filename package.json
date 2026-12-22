@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "concurrently --kill-others --names server,web \"npm:dev:server\" \"npm:dev:web\"",
-    "dev:server": "uv run fastapi dev server/main.py --port 8100 --reload-dir server",
+    "dev:server": "uv run fastapi dev server/main.py --port 8101 --reload-dir server",
     "dev:web": "vite",
     "build": "vite build"
   },
